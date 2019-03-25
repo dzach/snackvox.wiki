@@ -1,7 +1,7 @@
 ## Description of operation
 NOTE: 
 
-- The slanted notion *-option* referes to a widget option. 
+- The slanted notion *-option* refers to a widget option. 
 - *body* refers to audio content where the sound is above the trigger level, including troughs in between shorter than *-hold* seconds .
 
 ![how does it work](https://github.com/dzach/snackvox/blob/master/img/howdoesitwork.png)
